@@ -1,0 +1,147 @@
+{
+  "date_locale": "2026-12-06",
+  "archive": "SPM_C1_M1_L01_V02.zip",
+  "archive_sha256": "5f0ff25ae9073b93d69de14e98dec6c343da95f1ae1d588664fb2df6ec342d01",
+  "directories": [
+    "evaluations",
+    "evaluations/CASE-001-student-task-manager",
+    "knowledge",
+    "knowledge/C1-introduction",
+    "knowledge/C1-introduction/module-01",
+    "knowledge/C1-introduction/module-01/lesson-01",
+    "sandbox",
+    "skills",
+    "skills/spm-product-vision",
+    "skills/spm-product-vision/evals",
+    "skills/spm-product-vision/examples",
+    "skills/spm-product-vision/references",
+    "skills/spm-product-vision/templates",
+    "training",
+    "training/C1-introduction",
+    "training/C1-introduction/module-01",
+    "training/C1-introduction/module-01/lesson-01",
+    "training/C1-introduction/module-01/lesson-01/TP"
+  ],
+  "files": [
+    {
+      "path": "evaluations/CASE-001-student-task-manager/PROTOCOLE_COMPLEMENTAIRE.md",
+      "bytes": 599,
+      "sha256": "4d4ec0b86991a7d7d13ec2ae7edabba31100cbe920ab887113f9fa60f1b3a5ba"
+    },
+    {
+      "path": "INDEX.html",
+      "bytes": 5939,
+      "sha256": "afa6ef99bb558e6fe32eb7e513b844585747d50f1d82b6a6f72ddff7efd135e5"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/COURS.html",
+      "bytes": 10207,
+      "sha256": "44651451861efa4efe7aca1043232b147d87657daf357cd18c1665b505f59363"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/COURS.md",
+      "bytes": 5316,
+      "sha256": "aba8ab524b6e66216b86a7ca5a8430a784bf7cfe680b645ae622b682c3b91491"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/KNOWLEDGE.md",
+      "bytes": 7683,
+      "sha256": "abe655cec73c0ec1cb67604c38a1b4276ec4a9a565b48de4ae85005a5308266e"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/TRACEABILITY.md",
+      "bytes": 755,
+      "sha256": "d9d491550aff1230921acdda9a1532832d997654618fcba518d2a2151b836ee7"
+    },
+    {
+      "path": "knowledge/C1_REGISTRE_PROPOSITION.md",
+      "bytes": 1683,
+      "sha256": "1178ab866e2254e73c96852b2acee037d715a13776428db835f9e17e591e05bc"
+    },
+    {
+      "path": "LISEZ_MOI_INTEGRATION_V02.md",
+      "bytes": 1807,
+      "sha256": "8b3367082b837dde1a11ed1de702a330c200e7791a08339f89cd44ff1273d0ff"
+    },
+    {
+      "path": "sandbox/PLAN_DE_TRAVAIL_SPM_V02.html",
+      "bytes": 18276,
+      "sha256": "25f89c10a5ba79b6ee911e7649441de746d23b9972eeb83514e0c1c6da76305d"
+    },
+    {
+      "path": "sandbox/PLAN_DE_TRAVAIL_SPM_V02.md",
+      "bytes": 10887,
+      "sha256": "63e5979cfc03d77928abc1bd7ff6516d60bde6effdccfc3787098c491c0974cf"
+    },
+    {
+      "path": "skills/spm-product-vision/evals/ASSERTIONS.md",
+      "bytes": 856,
+      "sha256": "a58a20ea9d75a364d2a24a134dffcb291aa283f67ae21c9ede9706066da3e3d7"
+    },
+    {
+      "path": "skills/spm-product-vision/evals/evals.json",
+      "bytes": 1317,
+      "sha256": "4c51d587fa547be965ba2c749abb8cdf4dd7e7c8d857de80825d85a2ed8f00f9"
+    },
+    {
+      "path": "skills/spm-product-vision/examples/student.md",
+      "bytes": 511,
+      "sha256": "11636ca8759fd0dc8d7076d6af59d48ac1c504d87b3088a61dbdf01aa83ad40a"
+    },
+    {
+      "path": "skills/spm-product-vision/README.md",
+      "bytes": 529,
+      "sha256": "cb494711e6dc1ad9563e635b66d06b97a823499645f36db2ffc3cb7cbb2e7d3b"
+    },
+    {
+      "path": "skills/spm-product-vision/references/principles.md",
+      "bytes": 418,
+      "sha256": "71e8f53df01870e23333e338839df73558bdb230bf1f4a405f2e0fffab676a7d"
+    },
+    {
+      "path": "skills/spm-product-vision/SKILL.md",
+      "bytes": 1752,
+      "sha256": "2525de242b08d4740cb9d892602c82e4e74f2c26de17744bdd4e4951147cc64c"
+    },
+    {
+      "path": "skills/spm-product-vision/SPEC.md",
+      "bytes": 1228,
+      "sha256": "d4074709ff104fd44d312d68f5d8cdc06145f5885fd94794c552c28ad620f12f"
+    },
+    {
+      "path": "skills/spm-product-vision/templates/product-vision.md",
+      "bytes": 452,
+      "sha256": "629226dac2196f58e4cd03931bde2bdbb5d6df48d081caeb29ed0b78d6ff6fe5"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/CORRIGES.md",
+      "bytes": 1356,
+      "sha256": "4de606233002bede8128e41851277e7964df21f673e2e57512e50594fe48fba3"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/EXERCICES.html",
+      "bytes": 6085,
+      "sha256": "da3fff8a3eddfde40902172da003cd37d8662421422e4e144293fd9af70b9959"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/EXERCICES.md",
+      "bytes": 1821,
+      "sha256": "2ade6b8e64ae99777e888e12b59c3ff787bee905212d3b916da0a3ee56475a3c"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/TP/TP-01-MATT-POCOCK.md",
+      "bytes": 1726,
+      "sha256": "e2ae8c440fbc67998add4c1caf91095a7b7e4d81202f27f9483f072c76090f32"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/TP/TP-02-SPM.md",
+      "bytes": 1552,
+      "sha256": "931a6c96bba7fa73e16754ff7e2eea3990cbcef495e3a90d1fdc6910d750d604"
+    },
+    {
+      "path": "training/C1-introduction/module-01/lesson-01/TP/TP-03-INTEGRATION.md",
+      "bytes": 1893,
+      "sha256": "6ececf93a9158315a17b8da54366905fc7d781be5c7a8bfa47754b42d60d1cb5"
+    }
+  ]
+}

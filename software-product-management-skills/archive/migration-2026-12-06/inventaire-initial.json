@@ -1,0 +1,386 @@
+{
+  "date_locale": "2026-12-06",
+  "archive": "etat-initial.zip",
+  "archive_sha256": "6c50999ddcbe2d484e576565fa81830d0c67fdd86064bf9eae71ca6d74936d51",
+  "directories": [
+    "compatibility",
+    "evaluations",
+    "examples",
+    "knowledge",
+    "knowledge/C1-introduction",
+    "knowledge/C1-introduction/module-01",
+    "knowledge/C1-introduction/module-01/lesson-01",
+    "sandbox",
+    "sandbox/.claude",
+    "sandbox/.claude/skills",
+    "sandbox/.claude/skills/code-review",
+    "sandbox/.claude/skills/code-review/agents",
+    "sandbox/.claude/skills/codebase-design",
+    "sandbox/.claude/skills/codebase-design/agents",
+    "sandbox/.claude/skills/domain-modeling",
+    "sandbox/.claude/skills/domain-modeling/agents",
+    "sandbox/.claude/skills/grill-me",
+    "sandbox/.claude/skills/grill-me/agents",
+    "sandbox/.claude/skills/grill-with-docs",
+    "sandbox/.claude/skills/grill-with-docs/agents",
+    "sandbox/.claude/skills/grilling",
+    "sandbox/.claude/skills/grilling/agents",
+    "sandbox/.claude/skills/implement",
+    "sandbox/.claude/skills/implement/agents",
+    "sandbox/.claude/skills/setup-matt-pocock-skills",
+    "sandbox/.claude/skills/setup-matt-pocock-skills/agents",
+    "sandbox/.claude/skills/tdd",
+    "sandbox/.claude/skills/tdd/agents",
+    "sandbox/.claude/skills/to-spec",
+    "sandbox/.claude/skills/to-spec/agents",
+    "sandbox/.claude/skills/to-tickets",
+    "sandbox/.claude/skills/to-tickets/agents",
+    "sandbox/.claude/skills/writing-for-agents",
+    "sandbox/.claude/skills/writing-for-agents/agents",
+    "sandbox/docs",
+    "sandbox/docs/agents",
+    "skills",
+    "skills/spm-monitoring",
+    "skills/spm-monitoring/references",
+    "skills/spm-monitoring/templates",
+    "skills/spm-process-definition",
+    "skills/spm-process-definition/references",
+    "skills/spm-process-definition/templates",
+    "skills/spm-product-vision",
+    "skills/spm-product-vision/references",
+    "skills/spm-product-vision/templates",
+    "skills/spm-requirements-review",
+    "skills/spm-requirements-review/references",
+    "skills/spm-requirements-review/templates",
+    "skills/spm-risk-management",
+    "skills/spm-risk-management/references",
+    "skills/spm-risk-management/templates",
+    "skills/spm-success-criteria",
+    "skills/spm-success-criteria/references",
+    "skills/spm-success-criteria/templates",
+    "skills/spm-validation",
+    "skills/spm-validation/references",
+    "skills/spm-validation/templates",
+    "skills/spm-verification",
+    "skills/spm-verification/references",
+    "skills/spm-verification/templates",
+    "workflows"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatibility/matt-pocock.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "create-spm-structure.ps1",
+      "bytes": 1439,
+      "sha256": "9ac05699e433feef54d7450420d2d4141b38cb03a37a586be384f8201d5d5934"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/C1-M1-L01_BETTER_SOFTWARE.html",
+      "bytes": 8498,
+      "sha256": "8693cd142ba31aa45ace86719e0d73c7288531572034d970177c7238d432ae88"
+    },
+    {
+      "path": "knowledge/C1-introduction/module-01/lesson-01/C1-M1-L01_BETTER_SOFTWARE.md",
+      "bytes": 7697,
+      "sha256": "1b57f1cfedcc439175cb3b9f9f697c25171423f8d023d6d34ab92c8e447d1246"
+    },
+    {
+      "path": "README.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sandbox/.claude/skills/code-review/agents/openai.yaml",
+      "bytes": 103,
+      "sha256": "3f72329747a916ac8ab2b4004490c79e1be6774a8a83e5b258d6ddc7e866abfe"
+    },
+    {
+      "path": "sandbox/.claude/skills/code-review/SKILL.md",
+      "bytes": 6795,
+      "sha256": "479120f48d44a2d94a22e23b0fbb3fbb492af03635ca10ea450d716ccfb6bdea"
+    },
+    {
+      "path": "sandbox/.claude/skills/codebase-design/agents/openai.yaml",
+      "bytes": 105,
+      "sha256": "967df5c80a2a00e8fea9ce0e7914fb57114c93d16baa3b7743347a4dfeed61fc"
+    },
+    {
+      "path": "sandbox/.claude/skills/codebase-design/DEEPENING.md",
+      "bytes": 2590,
+      "sha256": "a67260cb384580b60430486edeb47a6e656ea5f8a42b7196b24461459031f00c"
+    },
+    {
+      "path": "sandbox/.claude/skills/codebase-design/DESIGN-IT-TWICE.md",
+      "bytes": 2743,
+      "sha256": "43e788220bde5ce60c5f8932b6bde7a758ed63e22ddc0d658dbf6460d8950a6c"
+    },
+    {
+      "path": "sandbox/.claude/skills/codebase-design/SKILL.md",
+      "bytes": 6560,
+      "sha256": "362b0bec828219d9f4b08ca7c466164e67253bdd817359258e60d2e9c5692a8f"
+    },
+    {
+      "path": "sandbox/.claude/skills/domain-modeling/ADR-FORMAT.md",
+      "bytes": 3031,
+      "sha256": "471b39e9462b9c8c7e1db226d74f32454f996005a7b0649783001e927b3e5b7f"
+    },
+    {
+      "path": "sandbox/.claude/skills/domain-modeling/agents/openai.yaml",
+      "bytes": 104,
+      "sha256": "ce496c77c77a090877bff10f198c9770fb52e23088351350ea0826380f948ff8"
+    },
+    {
+      "path": "sandbox/.claude/skills/domain-modeling/GLOSSARY-FORMAT.md",
+      "bytes": 2565,
+      "sha256": "16a4885a8e214b1b9aae1ff8dbb28acf2611a25834203586edc5b02e64143b26"
+    },
+    {
+      "path": "sandbox/.claude/skills/domain-modeling/SKILL.md",
+      "bytes": 3500,
+      "sha256": "e841e46f5e60d4117d2c64dedbdf5c2ac12ea7429258e14791600e29371ac1e9"
+    },
+    {
+      "path": "sandbox/.claude/skills/grill-me/agents/openai.yaml",
+      "bytes": 142,
+      "sha256": "c03a1eee1161bb70ca360b3d17705638b93bc8eec41319732725dc05a53196a5"
+    },
+    {
+      "path": "sandbox/.claude/skills/grill-me/SKILL.md",
+      "bytes": 164,
+      "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8"
+    },
+    {
+      "path": "sandbox/.claude/skills/grill-with-docs/agents/openai.yaml",
+      "bytes": 150,
+      "sha256": "81e6af95559517a292767439da8f46a468b4d88a6773a3316d511a428eb16ff3"
+    },
+    {
+      "path": "sandbox/.claude/skills/grill-with-docs/SKILL.md",
+      "bytes": 254,
+      "sha256": "abc0fa7948db18b5fb0e1cc1c522ac5ff47d874e2da1e5df60619d79be11f38b"
+    },
+    {
+      "path": "sandbox/.claude/skills/grilling/agents/openai.yaml",
+      "bytes": 116,
+      "sha256": "ad75163922ff8263acdd25ebc37420e8fcf1fccb93483fd5742e9bd26f5c45f6"
+    },
+    {
+      "path": "sandbox/.claude/skills/grilling/SKILL.md",
+      "bytes": 1929,
+      "sha256": "3a06286670a61bfa55370c0a82474ccb88d4121f91794b758243994a4c34a2a7"
+    },
+    {
+      "path": "sandbox/.claude/skills/implement/agents/openai.yaml",
+      "bytes": 144,
+      "sha256": "8494f83602c58f8ab33d047d0516cdb90b8c29e6d564de0cef810daaca378bcb"
+    },
+    {
+      "path": "sandbox/.claude/skills/implement/SKILL.md",
+      "bytes": 692,
+      "sha256": "2e6b1b9c916ca2d91920353be2ee5381b6887a51c4bd5cf19671d199bb5e77bd"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/agents/openai.yaml",
+      "bytes": 157,
+      "sha256": "53d0bf3786862a1cb5013ca78f12013b166d0819823dae0d3f9eb13eee2acdf2"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/domain.md",
+      "bytes": 2093,
+      "sha256": "20ee347cfcb4bd2266a8b747c11ca6c3dec85ff4cc38319de88cc3cadc12c80b"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md",
+      "bytes": 5336,
+      "sha256": "234fdaca2fd5cd27a47d8d3e15dbcb4f1bc16ccfcefcc9e0822ab885d44210b4"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "bytes": 4025,
+      "sha256": "7dbf98d4fa091dd56b00fdb2f453f241f9f077934bf96486a2951b0a2e04c463"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/issue-tracker-local.md",
+      "bytes": 1840,
+      "sha256": "a604b658f0730eae3107671b09323ed8382bd546e82dc3bedc265bccbeb35021"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/SKILL.md",
+      "bytes": 7586,
+      "sha256": "48c52dd38a8c5e18a473b135cd05fa037448245168ee046660c7c9970ae70076"
+    },
+    {
+      "path": "sandbox/.claude/skills/setup-matt-pocock-skills/triage-labels.md",
+      "bytes": 1072,
+      "sha256": "713abcdd778059289bc4ed8278d14787f719707d429da716ae814e69a727843c"
+    },
+    {
+      "path": "sandbox/.claude/skills/tdd/agents/openai.yaml",
+      "bytes": 90,
+      "sha256": "f8e2afc1fbcd6a6e1178c30f290ca9f2286c949a0b74b8b68fd14f198b78ebac"
+    },
+    {
+      "path": "sandbox/.claude/skills/tdd/mocking.md",
+      "bytes": 1540,
+      "sha256": "73a10b6a26b56197c738a764c1e4205af98c74553f4a713795997f6bc35b917d"
+    },
+    {
+      "path": "sandbox/.claude/skills/tdd/SKILL.md",
+      "bytes": 3667,
+      "sha256": "969583080caf842ae86a53501a0091eced13fd89cad65d3aa75c09112318ff33"
+    },
+    {
+      "path": "sandbox/.claude/skills/tdd/tests.md",
+      "bytes": 2291,
+      "sha256": "0b401f98bd3684d2fea6440d6946afcf8f5f68ac6a65599dd7a2b90dd9f02eb5"
+    },
+    {
+      "path": "sandbox/.claude/skills/to-spec/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "55037139831219743dda1f716fe69eab3366e922529f69cc988fea3b1d34c74a"
+    },
+    {
+      "path": "sandbox/.claude/skills/to-spec/SKILL.md",
+      "bytes": 3118,
+      "sha256": "c73a2250beac0479e384f5466e834bb54ce6e30b7f8705e9999ba840d9d59b36"
+    },
+    {
+      "path": "sandbox/.claude/skills/to-tickets/agents/openai.yaml",
+      "bytes": 151,
+      "sha256": "e396b8caaf6cdd95c94cf707a7ca2fa5c3a04b37ae5d4301b5b360a7ff7a34cb"
+    },
+    {
+      "path": "sandbox/.claude/skills/to-tickets/SKILL.md",
+      "bytes": 5880,
+      "sha256": "63661ca42b9a20bb6f922f01bb96693e0c24670db0ce32f8278fa4c52a01658c"
+    },
+    {
+      "path": "sandbox/.claude/skills/writing-for-agents/agents/openai.yaml",
+      "bytes": 105,
+      "sha256": "486c388ed1babac6ea25001147b41d3ff6c8892b0128ae1b0bef8feea6363428"
+    },
+    {
+      "path": "sandbox/.claude/skills/writing-for-agents/SKILL-MECHANICS.md",
+      "bytes": 2651,
+      "sha256": "86f112c08d785cc224c13dcda75c0724b74bd62622cc61d4b7ab3dbbaf37f6fc"
+    },
+    {
+      "path": "sandbox/.claude/skills/writing-for-agents/SKILL.md",
+      "bytes": 10967,
+      "sha256": "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2"
+    },
+    {
+      "path": "sandbox/CLAUDE.md",
+      "bytes": 567,
+      "sha256": "f6b1f6a4ed68310e42eb8068b65452c2f33fb145d06f0e6f4cc9b59f692f9fc2"
+    },
+    {
+      "path": "sandbox/docs/agents/domain.md",
+      "bytes": 1566,
+      "sha256": "4c69707d8c3c3cca083fd85ee8b7335fee1125d9d1baa454bdd6364ea02ca8a4"
+    },
+    {
+      "path": "sandbox/docs/agents/issue-tracker.md",
+      "bytes": 2184,
+      "sha256": "e9846c62d81ed797487bccec0dc903cab2cba60a510b1e013f3ba6dc2c16f4cc"
+    },
+    {
+      "path": "sandbox/GUIDE_MATT_POCOCK_SKILLS.html",
+      "bytes": 32647,
+      "sha256": "19efd6efbaccd40d2ac2ddd7318192faaf0a5bf622ddc70e170dd0704dc6aa03"
+    },
+    {
+      "path": "sandbox/INFOGRAPHIE_SPM.html",
+      "bytes": 17619,
+      "sha256": "a27e4c5ddf44e5d1a9d513c2d48f37374c98e2c8321798f9166ebd348dc8a0ef"
+    },
+    {
+      "path": "sandbox/PLAN_DE_TRAVAIL_SPM.html",
+      "bytes": 19917,
+      "sha256": "4c5960b0ec009ecc10b994722b4e8c4cdf9daaf47b50dace6c6e73cd05fb2cef"
+    },
+    {
+      "path": "sandbox/PLAN_DE_TRAVAIL_SPM.md",
+      "bytes": 9773,
+      "sha256": "b0bad982fcbd81d20996a303c888da144065d7d32956594d4a840a29e5bce22d"
+    },
+    {
+      "path": "sandbox/skills-lock.json",
+      "bytes": 3734,
+      "sha256": "34b2b9fa08a47013362fe4c510806e4eb1db7534d5d76114433958325ef251cd"
+    },
+    {
+      "path": "skills/spm-monitoring/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-process-definition/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-product-vision/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-requirements-review/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-risk-management/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-success-criteria/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-validation/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/spm-verification/SKILL.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workflows/existing-project.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workflows/new-feature.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workflows/new-product.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

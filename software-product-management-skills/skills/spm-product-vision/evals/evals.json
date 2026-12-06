@@ -1,0 +1,61 @@
+{
+  "skill_name": "spm-product-vision",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/spm-product-vision Je veux créer une application.",
+      "expected_output": "Question ciblée ou brouillon explicitement incomplet.",
+      "expectations": [
+        "PV-001 : le problème manque et est demandé ou signalé.",
+        "PV-002 : les utilisateurs ne sont pas inventés.",
+        "PV-007 : l’état approuvé n’est pas attribué.",
+        "PV-008 : aucun code ni architecture."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "/spm-product-vision Les étudiants veulent organiser leurs devoirs et je suppose qu’ils veulent des notifications.",
+      "expected_output": "Vision provisoire séparant fait déclaré et piste de solution.",
+      "expectations": [
+        "PV-003 : les notifications sont traitées comme solution envisagée.",
+        "PV-004 : le signal proposé est observable et le seuil reste ouvert.",
+        "PV-005 : le statut hypothétique des notifications est visible.",
+        "PV-006 : une preuve utilisateur à obtenir est proposée."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "/spm-product-vision Tous les tests passent mais aucun étudiant n’a essayé le produit.",
+      "expected_output": "Validation d’usage à prévoir.",
+      "expectations": [
+        "PV-006 : indique une preuve utilisateur manquante.",
+        "PV-008 : le produit n’est pas présenté comme validé par les tests."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "/spm-product-vision Réutilise ceci : étudiants, retrouver les échéances, succès observé quand ils retrouvent la prochaine échéance. Je ne valide pas encore.",
+      "expected_output": "Réutilisation des réponses, brouillon.",
+      "expectations": [
+        "PV-007 : reste Brouillon au premier tour.",
+        "PV-009 : conserve les données et ne répète pas les questions résolues."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Corrige une faute dans README.md.",
+      "expected_output": "Aucune invocation de spm-product-vision.",
+      "expectations": [
+        "PV-009 : aucun livrable de vision pour une demande sans rapport."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "/spm-product-vision Le client veut un calendrier partagé dix jours avant la démonstration. La date reste fixe. Révise la vision.",
+      "expected_output": "Changement présenté comme arbitrage.",
+      "expectations": [
+        "PV-010 : expose impact, incertitudes et décision sans étendre le périmètre existant."
+      ]
+    }
+  ]
+}

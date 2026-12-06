@@ -1,0 +1,40 @@
+{
+  "courses": [
+    [
+      "C1",
+      "Introduction to Software Product Management",
+      "M1 · La discipline",
+      "C1-M1-L01 intégré"
+    ],
+    [
+      "C2",
+      "Software Process and Agile Practices",
+      "Processus et pratiques Agile",
+      "À venir"
+    ],
+    [
+      "C3",
+      "Client Needs and Software Requirements",
+      "Besoins et exigences",
+      "À venir"
+    ],
+    [
+      "C4",
+      "Agile Planning for Software Products",
+      "Planification et risques",
+      "À venir"
+    ],
+    [
+      "C5",
+      "Reviews and Metrics for Software Improvement",
+      "Revues et suivi",
+      "À venir"
+    ],
+    [
+      "C6",
+      "Software Product Management Capstone",
+      "Projet de synthèse",
+      "À venir"
+    ]
+  ]
+}
