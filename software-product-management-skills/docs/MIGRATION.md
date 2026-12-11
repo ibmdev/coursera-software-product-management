@@ -30,3 +30,7 @@ Le [plan actif](PLAN_DE_TRAVAIL.md) reste dans docs/. Le plan historique conserv
 ## Revenir à l’état initial
 
 Extraire le ZIP dans un emplacement de récupération vide et comparer ses empreintes à l’inventaire. Comparer ensuite les fichiers récupérés au projet courant. Restaurer les chemins voulus après avoir préservé les modifications ultérieures. Toute suppression de nouveaux fichiers demande ton accord.
+
+## Retrait du 2026-12-11
+
+Avec l’accord de l’apprenant, le parcours ne comporte plus que des TP dans Claude Code. Ont été supprimés : EXERCICES et CORRIGES (Markdown et HTML) de L01 à L03, PARCOURS.html, les renvois CASE-001.md à CASE-003.md, C1-M1-L01_BETTER_SOFTWARE.md et .html, create-spm-structure.ps1 et le dossier vide examples/. Les fichiers de l’inventaire initial restent récupérables dans l’archive de ce dossier ; les autres dans l’historique Git (commit d099bd7) pour L01. Les exercices de L02 et L03 n’avaient jamais été commités.

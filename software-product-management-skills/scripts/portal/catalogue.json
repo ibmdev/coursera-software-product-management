@@ -4,7 +4,7 @@
       "C1",
       "Introduction to Software Product Management",
       "M1 · La discipline",
-      "C1-M1-L01 intégré"
+      "Trois leçons intégrées"
     ],
     [
       "C2",
@@ -36,5 +36,29 @@
       "Projet de synthèse",
       "À venir"
     ]
-  ]
+  ],
+  "lessons": {
+    "lesson-01": {
+      "title": "Un meilleur logiciel",
+      "practical_title": "Student Task Manager"
+    },
+    "lesson-02": {
+      "title": "Pourquoi la gestion de produits logiciels ?",
+      "practical_title": "Portail de demandes d’intervention — démonstration métier",
+      "practicals": [
+        ["TP-01-MATT-POCOCK", "L02-TP01 · Matt Pocock", "Clarifier la démonstration et ses dépendances."],
+        ["TP-02-SPM", "L02-TP02 · SPM", "Formaliser une vision et une preuve utilisateur."],
+        ["TP-03-INTEGRATION", "L02-TP03 · Intégration", "Comparer les synthèses B et C sur un même entretien."]
+      ]
+    },
+    "lesson-03": {
+      "title": "Le rôle du chef de produit logiciel",
+      "practical_title": "Portail de demandes d’intervention — demande de rappels",
+      "practicals": [
+        ["TP-01-MATT-POCOCK", "L03-TP01 · Matt Pocock", "Clarifier une demande et reformuler le problème."],
+        ["TP-02-SPM", "L03-TP02 · SPM", "Relier vision, valeur métier et observation."],
+        ["TP-03-INTEGRATION", "L03-TP03 · Intégration", "Comparer les synthèses et préparer une exigence."]
+      ]
+    }
+  }
 }

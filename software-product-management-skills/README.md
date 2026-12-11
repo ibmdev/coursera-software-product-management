@@ -4,9 +4,13 @@ Ouvre [le portail local](INDEX.html) pour accéder au cours, aux exercices, aux 
 
 ## Prise en main
 
-1. Lire [Un meilleur logiciel — Better Software](knowledge/C1-introduction/module-01/lesson-01/COURS.html).
-2. Faire les [exercices](training/C1-introduction/module-01/lesson-01/EXERCICES.html#exercices), puis consulter les [corrigés](training/C1-introduction/module-01/lesson-01/CORRIGES.html).
-3. Lire [le TP CASE-001](training/C1-introduction/module-01/lesson-01/TP/TP-01-MATT-POCOCK.html) et [le protocole](evaluations/PROTOCOLE.md) avant de démarrer Claude Code dans le sandbox.
+1. Relire les cours [L01](knowledge/C1-introduction/module-01/lesson-01/COURS.html), [L02](knowledge/C1-introduction/module-01/lesson-02/COURS.html)  et [L03](knowledge/C1-introduction/module-01/lesson-03/COURS.html).
+2. Ouvrir [le parcours de travaux pratiques](TRAVAUX_PRATIQUES.html) : tous les TP se font dans Claude Code avec les skills Matt Pocock et SPM.
+3. Commencer par [TP-PRJ-01 — TaskManagerAI](projects/taskmanagerai/tp/TP-PRJ-01/ENONCE.html), après `python scripts/setup_workspace.py projects/taskmanagerai`.
+
+## Apprendre par la pratique
+
+Lancer Claude Code depuis ce dossier, puis `/spm-learning status` et `/spm-learning next`. Méthode : [méthodologie](docs/METHODOLOGIE_APPRENTISSAGE.md). Jalons : [ROADMAP](ROADMAP.md). Les exercices et corrigés de training/ sont conservés pour mémoire mais ne font plus partie du parcours.
 
 ## Maintenir le projet
 

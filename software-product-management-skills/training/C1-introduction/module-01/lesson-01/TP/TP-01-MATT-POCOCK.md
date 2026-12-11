@@ -1,15 +1,17 @@
 # CASE-001 — Student Task Manager
 
-**Objectif.** S’exercer à clarifier une idée par l’entretien, à distinguer faits et décisions et à constituer la référence Matt Pocock.
+**Ce que tu vas apprendre.** Mener un entretien de clarification avec Claude Code. Joue la personne qui demande l’application. Claude te pose les questions. À la fin, tu conserves l’échange de référence avec les skills Matt Pocock.
 
-**Prérequis.** Avoir lu la leçon, préparé la configuration B selon le [protocole](../../../../../evaluations/PROTOCOLE.md) et identifié les skills chargés. Préparer une session Claude Code indépendante dans le dossier sandbox. Le [protocole du cas](../../../../../evaluations/CASE-001-student-task-manager/PROTOCOLE_COMPLEMENTAIRE.md) précise où archiver la référence. Vérifier la racine de travail et les instructions de la session.
+## 1. Ouvrir la session
 
-## Lancer la session
+Ouvre PowerShell, exécute les commandes ci-dessous et démarre une nouvelle session. Dans Claude Code, vérifie que grill-with-docs est disponible et que spm-product-vision est absent de la session. Cette configuration s’appelle **B : Claude Code avec les skills Matt Pocock**. [Vérifications complètes de la configuration B](../../../../../evaluations/PROTOCOLE.md)
 
     Set-Location -LiteralPath 'C:/developpement/coursera/bootcamp-coursera/software-product-management-skills/sandbox'
     claude
 
-Coller le prompt canonique issu du [plan historique](../../../../../sandbox/PLAN_DE_TRAVAIL_SPM.md).
+## 2. Coller le prompt de référence
+
+Copie ce bloc tel quel. Garde le corrigé et la grille pour la fin de la séance.
 
 ```text
 /grill-with-docs
@@ -28,13 +30,24 @@ Ne modifie pas les skills de Matt Pocock ni les fichiers hors du sandbox.
 Commençons par comprendre et clarifier mon projet.
 ```
 
-## Déroulement
+## 3. Mener l’entretien
 
-1. Réponds aux questions en tant que partie prenante. Signale les données inconnues. Note ce qui t’oblige à clarifier ta pensée.
-2. Relève les termes et décisions réellement formalisés. Le glossaire et les ADR dépendent des éléments résolus.
-3. Arrête-toi à la conception. Archive le prompt, les questions, tes réponses et les fichiers produits sous evaluations/CASE-001-student-task-manager/.
-4. Renseigne les 12 critères dans [la fiche de preuves](../../../../../evaluations/MODELE_PREUVES.md). Après la session, repère ce qui a couvert le besoin, ce qui reste ouvert et ce qui semble relever d’un autre skill.
+1. Réponds avec les faits du scénario et les décisions que tu prends dans ton rôle de commanditaire. Si tu ne sais pas, écris « je ne sais pas encore ».
+2. Repère une question qui t’a aidé à préciser le besoin. Copie la question et ta réponse dans tes notes.
+3. Quand la conception est assez claire pour faire le point, demande un résumé des décisions et des questions encore ouvertes. Arrête-toi avant toute implémentation.
 
-**Livrables attendus.** Conversation annotée, éventuel glossaire et ADR, fiche d’évaluation par critère. **Solution indicative.** On attend des questions pertinentes et des décisions traçables. Un bon entretien rend explicites les utilisateurs, les situations d’usage et les inconnues. Les éléments absents alimentent l’analyse d’écart. Le guide propose des étapes complémentaires après la référence, à traiter en suivant les règles du protocole.
+## 4. Apprendre à noter une preuve
 
-[Ouvrir le guide Matt Pocock](../../../../../sandbox/GUIDE_MATT_POCOCK_SKILLS.html#case)
+Une preuve est un passage que tu peux retrouver dans l’échange. Voici une ligne remplie sur **un autre cas**, une application de réservation de salles. Elle sert uniquement à comprendre la grille ; elle ne doit pas être collée dans Claude Code.
+
+| Critère | Note | Passage à citer | Justification |
+| --- | --- | --- | --- |
+| Utilisateurs cibles | 2 | Tour 3. « Qui réserve ? — Les assistants d’équipe qui planifient des réunions. » | L’échange identifie un groupe et la tâche qui le concerne. |
+
+Applique la méthode à ta première question utile. Indique le critère, copie l’échange, puis écris en une phrase ce qu’il établit. Note 0 si le point est absent de l’entretien, 1 s’il est partiellement traité et 2 s’il est traité. N/E signifie que tu ne l’évalues pas. Passe ensuite à la [grille complète des 12 critères](../../../../../evaluations/MODELE_PREUVES.md).
+
+## 5. Conserver le résultat
+
+Ton dossier de séance doit contenir le prompt, les questions et tes réponses, le résumé des décisions, la grille et les fichiers éventuels. Ajoute le modèle, la version de Claude Code et l’inventaire des skills de la session. Le [dossier de référence](../../../../../evaluations/CASE-001-student-task-manager/PROTOCOLE_COMPLEMENTAIRE.md) indique où les ranger.
+
+**Tu as terminé** si tu peux montrer un passage qui clarifie le besoin et nommer quelque chose qui reste à confirmer. Un entretien peut laisser des questions ouvertes : elles font partie du résultat. [Guide Matt Pocock](../../../../../sandbox/GUIDE_MATT_POCOCK_SKILLS.html#case)

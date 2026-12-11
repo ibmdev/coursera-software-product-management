@@ -9,7 +9,7 @@
 - Décrire le rôle du Software Product Manager et la place du client auprès de l’équipe.
 - Relier un changement de périmètre à une décision et à une boucle de feedback.
 
-[Exercices](../../../../training/C1-introduction/module-01/lesson-01/EXERCICES.md) · [Connaissances](KNOWLEDGE.md) · [Traçabilité](TRACEABILITY.md)
+[Travaux pratiques](../../../../TRAVAUX_PRATIQUES.html) · [Connaissances](KNOWLEDGE.md) · [Traçabilité](TRACEABILITY.md)
 
 ## Synthèse pédagogique
 
@@ -62,4 +62,4 @@ Les notes confirment les trois objectifs en p. 3–4. La p. 6 élargit la réuss
 
 Une équipe peut livrer une solution conforme qui répond mal au besoin. Elle peut aussi répondre à un besoin sans avoir de processus capable de soutenir les changements. Examiner les trois perspectives et demander la preuve propre à chacune. Les exemples, pratiques et scénarios proposés sont des adaptations du laboratoire.
 
-[Sources consultées](SOURCES.md) · [Parcours pratique](../../../../training/C1-introduction/module-01/lesson-01/EXERCICES.md)
+[Sources consultées](SOURCES.md) · [Travaux pratiques](../../../../TRAVAUX_PRATIQUES.html)

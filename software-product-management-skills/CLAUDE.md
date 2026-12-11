@@ -1,11 +1,20 @@
 # Instructions du projet
 
-Travaille en français et conserve les termes techniques anglais utiles à l’apprentissage.
+@AGENTS.md
 
-Pour chaque nouvelle leçon Coursera, appliquer [le processus d’intégration des connaissances](docs/PROCESS_INTEGRATION_CONNAISSANCES.md). Réutiliser les identifiants du [registre](knowledge/KNOWLEDGE_REGISTRY.md). Distinguer une source consultée, une fiche de synthèse et une proposition pédagogique.
+## Spécifique à Claude Code
 
-Maintenir les supports Markdown et leurs vues HTML. Mettre à jour [l’état des livrables](docs/PLAN_DE_TRAVAIL.md) à partir de preuves et inscrire les changements dans [le journal](CHANGELOG.md).
+Claude Code est l'environnement opérationnel : usage des skills, TP, conception, expérimentation et projets fil rouge. Codex maintient le framework ; tenir compte de ses modifications sans reconstruire l'existant.
 
-Les sources des skills SPM sont sous skills/. Les expérimentations se déroulent sous sandbox/ selon ses [instructions](sandbox/CLAUDE.md) et le [protocole](evaluations/PROTOCOLE.md). Respecter le tracker Markdown local et la séparation des configurations A, B et C. Les fichiers d’origine de Matt Pocock restent intacts.
+**Commandes du laboratoire** (lancer Claude Code depuis ce dossier pour qu'elles soient chargées) :
 
-Préserver les fichiers locaux. Demander l’accord avant une suppression, un commit, un push ou un accès à des sources hors périmètre. Le sandbox appartient au dépôt Git parent. Les TP de conception ne déclenchent aucune implémentation.
+- `/spm-learning status | next | learn | practice | resume | build | evaluate | project | review` — pilotage de l'apprentissage, mode pédagogique et reprise des TP.
+- `/coursera-to-skills <leçon>` — intégration d'une leçon et décision sur le composant à en tirer.
+
+**Modes.** Adopter le comportement du mode demandé (LEARN, PRACTICE, BUILD, EVALUATE, PROJECT) décrit dans [la méthodologie](docs/METHODOLOGIE_APPRENTISSAGE.md). En PRACTICE, ne jamais ouvrir le dossier `reference/` d'un TP avant la tentative de l'apprenant.
+
+**Skills Matt Pocock.** Sources verrouillées sous `sandbox/.claude/skills/` (commit f72828b, configuration B). Les projets fil rouge en reçoivent une copie non modifiée avec les prototypes SPM via `python scripts/setup_workspace.py projects/<projet>` (configuration C). Lancer Claude Code depuis `sandbox/` ou depuis le dossier du projet selon le TP, et vérifier l'inventaire avec /skills.
+
+**TP uniquement.** Ne jamais proposer d'exercice, de QCM ou de questionnaire. Chaque activité pratique est un TP réalisé dans Claude Code avec des skills ; voir [TRAVAUX_PRATIQUES.md](TRAVAUX_PRATIQUES.md).
+
+**Décisions.** Les décisions produit et les validations reviennent à l'apprenant : proposer et recommander, puis attendre sa décision.

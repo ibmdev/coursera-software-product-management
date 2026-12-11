@@ -18,7 +18,10 @@ PRACTICALS = (
     ("TP-02-SPM", "CASE-002 · SPM", "Formaliser et examiner une vision produit."),
     ("TP-03-INTEGRATION", "CASE-003 · Intégration", "Comparer l’apport de la vision à partir des mêmes faits."),
 )
+CATALOGUE = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))
 FENCE = "\x60" * 3
+PRACTICE_PAGE = Path("TRAVAUX_PRATIQUES.html")
+PROJECT_TPS = (Path("projects/taskmanagerai/tp/TP-PRJ-01/ENONCE.md"),)
 CSS = (ASSETS / "style.css").read_text(encoding="utf-8").strip()
 
 
@@ -33,7 +36,7 @@ def link(source, target):
 def page(path, title, body, script=""):
     home = link(path, Path("INDEX.html"))
     progress = link(path, Path("docs/SUIVI.html"))
-    practice = link(path, TRAINING / "EXERCICES.html")
+    practice = link(path, PRACTICE_PAGE)
     script_tag = f"<script>{script}</script>" if script else ""
     return f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -64,14 +67,19 @@ def card(title, description, href=None):
 
 
 def index():
-    courses = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))["courses"]
+    courses = CATALOGUE["courses"]
     course_cards = []
     for code, title, focus, status in courses:
         extra = ""
         if code == "C1":
-            extra = f'<p><a href="{KNOWLEDGE.as_posix()}/COURS.html">Un meilleur logiciel</a></p><p class="meta">Module 2 · Fondements à venir</p>'
+            links = "".join(
+                f'<li><a href="{KNOWLEDGE.with_name(folder).as_posix()}/COURS.html">{html.escape(info["title"])}</a></li>'
+                for folder, info in CATALOGUE["lessons"].items()
+            )
+            extra = f'<ul>{links}</ul><p class="meta">Module 2 · Fondements à venir</p>'
         course_cards.append(f'<article class="card"><p class="meta">{html.escape(code)} · {html.escape(status)}</p><h3>{html.escape(title)}</h3><p>{html.escape(focus)}</p>{extra}</article>')
     docs = [
+        ("Intégrer un cours", "Mémo : déposer les sources, lancer /coursera-to-skills, valider.", "docs/INTEGRER_UN_COURS.html"),
         ("Registre des connaissances", "Identifiants, provenance et statut.", "knowledge/REGISTRE.html"),
         ("Glossaire méthodologique", "Termes français et anglais.", "knowledge/GLOSSAIRE.html"),
         ("Guide Matt Pocock", "Catalogue et scénarios du sandbox.", "sandbox/GUIDE_MATT_POCOCK_SKILLS.html"),
@@ -81,21 +89,26 @@ def index():
         ("Plan de travail", "Jalons et état des livrables.", "docs/PLAN_DE_TRAVAIL.md"),
         ("Journal des évolutions", "Changements documentés.", "CHANGELOG.md"),
     ]
+    exercises = card("Parcours de travaux pratiques", "Tous les TP avec Claude Code, les skills Matt Pocock et les skills SPM.", PRACTICE_PAGE.as_posix())
+    exercises += card("TP-PRJ-01 — TaskManagerAI", "TP principal : cadrer un besoin en pilotant une chaîne de skills.", PROJECT_TPS[0].with_suffix(".html").as_posix())
+    exercises += card("Méthodologie", "Learning by doing, modes et règles des TP.", "docs/METHODOLOGIE_APPRENTISSAGE.md")
     return f"""<section class="hero"><p class="meta">Université de l’Alberta · Parcours Coursera</p><h1>SPM Learning<br>&amp; Skills Lab</h1><p>Apprendre à décider quel produit construire, à vérifier ce qui a été réalisé et à organiser le travail. Appliquer ces méthodes avec Claude Code.</p><a class="button" href="{KNOWLEDGE.as_posix()}/COURS.html">Commencer la leçon</a> <a href="docs/SUIVI.html">Voir l’avancement</a></section>
 <section id="cours"><h2>Les six cours</h2><div class="grid">{''.join(course_cards)}</div></section>
-<section><h2>Mettre en pratique</h2><div class="grid">{card('Exercices et corrigés', 'Quiz, étude de cas et barème.', TRAINING.as_posix() + '/EXERCICES.html#exercices')}{card('Travaux pratiques', 'Trois expériences autour de Student Task Manager.', TRAINING.as_posix() + '/EXERCICES.html#tp')}</div></section>
+<section><h2>Mettre en pratique</h2><div class="grid">{exercises}</div></section>
 <section><h2>Références du laboratoire</h2><div class="grid">{''.join(card(*item) for item in docs)}</div></section>"""
 
 
 def lesson_inline(text):
     """Render the inline Markdown used by the course files, escaping source text."""
-    pattern = r"\[([^\]\n]+)\]\(([^)\n]+)\)|\*\*(.+?)\*\*"
+    pattern = r"\[([^\]\n]+)\]\(([^)\n]+)\)|\*\*(.+?)\*\*|`([^`\n]+)`"
     parts = []
     end = 0
     for match in re.finditer(pattern, text):
         parts.append(html.escape(text[end:match.start()]))
-        label, target, strong = match.groups()
-        if target is not None:
+        label, target, strong, code = match.groups()
+        if code is not None:
+            parts.append(f"<code>{html.escape(code)}</code>")
+        elif target is not None:
             parts.append(f'<a href="{html.escape(target)}">{html.escape(label)}</a>')
         else:
             parts.append(f"<strong>{html.escape(strong)}</strong>")
@@ -168,46 +181,52 @@ def reading_article(source, heading, anchor):
 
 
 def lesson(path):
-    template = Template((ASSETS / "lesson.html").read_text(encoding="utf-8"))
+    folder = path.parent.name
+    template_name = "lesson.html" if folder == KNOWLEDGE.name else f"{folder}.html"
+    template = Template((ASSETS / template_name).read_text(encoding="utf-8"))
     return template.substitute(
         article=reading_article(read(path.with_suffix(".md")), "Cours complet", "cours-complet"),
-        practice=link(path, TRAINING / "EXERCICES.html"),
+        practice=link(path, PRACTICE_PAGE),
         registry=link(path, Path("knowledge/REGISTRE.html")),
     )
 
 
-def practice():
-    plan = read("sandbox/PLAN_DE_TRAVAIL_SPM.md")
-    prompt = plan.split("Prompt à transmettre", 1)[1].split("\x60\x60\x60text\n", 1)[1].split("\n\x60\x60\x60", 1)[0]
-    source = read(TRAINING / "EXERCICES.md").replace("](CORRIGES.md)", "](CORRIGES.html)")
-    source = source.replace("](TP/TP-01-MATT-POCOCK.md)", "](TP/TP-01-MATT-POCOCK.html)")
-    practical_cards = "".join(card(label, summary, f"TP/{stem}.html") for stem, label, summary in PRACTICALS)
-    exercises = reading_article(source, "Exercices sur 20", "exercices")
-    return f"""<h1>Exercices et TP</h1>
-<p><a href="#exercices">Énoncés</a> · <a href="#tp">Travaux pratiques</a></p>
-{exercises}
-<p><a class="button" href="CORRIGES.html">Consulter le barème et les corrigés</a></p>
-<section id="tp"><h2>Student Task Manager</h2><div class="grid">{practical_cards}</div>
-<h3 style="margin-top:20px">Prompt canonique CASE-001</h3>{copy_block(prompt, "Copier le prompt", "prompt")}</section>"""
-
-
-def practical(path):
+def practical(path, practicals):
     source = read(path.with_suffix(".md"))
     title = source.splitlines()[0].removeprefix("# ")
-    for stem, _, _ in PRACTICALS:
+    for stem, _, _ in practicals:
         source = source.replace(f"]({stem}.md)", f"]({stem}.html)")
     article = reading_article(source, "Consignes du TP", "consignes")
     body = (
         f'<h1>{html.escape(title)}</h1>'
-        '<p><a href="../EXERCICES.html#tp">Revenir aux travaux pratiques</a></p>'
+        f'<p><a href="{link(path, PRACTICE_PAGE)}">Revenir aux travaux pratiques</a></p>'
         + article
     )
     return title, body, COPY
 
 
-def corrections():
-    article = reading_article(read(TRAINING / "CORRIGES.md"), "Barème et solutions", "solutions")
-    return '<h1>Corrigés — Un meilleur logiciel</h1><p><a href="EXERCICES.html#exercices">Revenir aux énoncés</a></p>' + article
+def practice_overview():
+    source = read("TRAVAUX_PRATIQUES.md")
+    source = re.sub(r"\]\(((?:training|projects)/[^)]+)\.md\)", r"](\1.html)", source)
+    title = source.splitlines()[0].removeprefix("# ")
+    return title, f"<h1>{html.escape(title)}</h1>" + reading_article(source, "Parcours", "tp"), COPY
+
+
+def reference_page(path, heading):
+    source = read(path.with_suffix(".md"))
+    title = source.splitlines()[0].removeprefix("# ")
+    return title, f"<h1>{html.escape(title)}</h1>" + reading_article(source, heading, "memo"), COPY
+
+
+def project_practical(path):
+    source = read(path.with_suffix(".md"))
+    title = source.splitlines()[0].removeprefix("# ")
+    body = (
+        f"<h1>{html.escape(title)}</h1>"
+        f'<p><a href="{link(path, PRACTICE_PAGE)}">Revenir aux travaux pratiques</a></p>'
+        + reading_article(source, "Consignes du TP", "consignes")
+    )
+    return title, body, COPY
 
 
 COPY = """
@@ -244,8 +263,6 @@ def main():
     parser = argparse.ArgumentParser(description="Générer les vues autonomes du laboratoire.")
     parser.add_argument("--check", action="store_true", help="Vérifier sans réécrire les vues.")
     args = parser.parse_args()
-    course = KNOWLEDGE / "COURS.html"
-    training = TRAINING / "EXERCICES.html"
     titles = [
         "spm-product-vision", "spm-success-criteria", "spm-process-definition",
         "spm-requirements-review", "spm-risk-management", "spm-verification",
@@ -255,22 +272,24 @@ def main():
     catalogue += "".join(card(name, "Dossier candidat.") for name in titles[1:])
     outputs = {
         Path("INDEX.html"): ("Accueil", index(), ""),
-        course: ("Un meilleur logiciel", lesson(course), ""),
-        training: ("Exercices et TP", practice(), COPY),
-        TRAINING / "CORRIGES.html": ("Corrigés", corrections(), ""),
-        KNOWLEDGE / "C1-M1-L01_BETTER_SOFTWARE.html": alias(
-            "Un meilleur logiciel", course.name, ["objectifs", "principes", "tests", "skills", "registre"]
-        ),
-        TRAINING / "PARCOURS.html": alias("Exercices et TP", training.name, ["exercices", "tp"]),
+        PRACTICE_PAGE: practice_overview(),
+        Path("docs/INTEGRER_UN_COURS.html"): reference_page(Path("docs/INTEGRER_UN_COURS.html"), "Mémo"),
+        **{tp.with_suffix(".html"): project_practical(tp.with_suffix(".html")) for tp in PROJECT_TPS},
         Path("knowledge/REGISTRE.html"): ("Registre", '<h1>Registre des connaissances</h1><p><a href="KNOWLEDGE_REGISTRY.md">Source Markdown</a> · <a href="TRACEABILITY.md">Traçabilité</a></p>' + markdown_tables("knowledge/KNOWLEDGE_REGISTRY.md"), ""),
         Path("knowledge/GLOSSAIRE.html"): ("Glossaire", '<h1>Glossaire méthodologique</h1>' + markdown_tables("knowledge/GLOSSARY.md"), ""),
         Path("docs/SUIVI.html"): ("Suivi", '<h1>État des livrables</h1><p><a href="PLAN_DE_TRAVAIL.md">Plan de travail et prochains jalons</a> · <a href="../CHANGELOG.md">Journal des évolutions</a></p>' + markdown_tables("docs/PLAN_DE_TRAVAIL.md"), ""),
         Path("docs/SKILLS.html"): ("Skills SPM", '<h1>Skills SPM</h1><div class="grid">' + catalogue + "</div>", ""),
         Path("docs/WORKFLOWS.html"): ("Workflows", '<h1>Workflows</h1><div class="grid">' + card("Nouveau produit", "De l’entretien à la vision.", "../workflows/new-product.md") + card("Nouvelle fonctionnalité", "Du besoin à l’arbitrage.", "../workflows/new-feature.md") + card("Projet existant", "Partir des décisions et des preuves disponibles.", "../workflows/existing-project.md") + "</div>", ""),
     }
-    for stem, _, _ in PRACTICALS:
-        path = TRAINING / "TP" / f"{stem}.html"
-        outputs[path] = practical(path)
+    for folder, info in CATALOGUE["lessons"].items():
+        course = KNOWLEDGE.with_name(folder) / "COURS.html"
+        training = TRAINING.with_name(folder)
+        title = info["title"]
+        practicals = info.get("practicals", PRACTICALS)
+        outputs[course] = (title, lesson(course), "")
+        for stem, _, _ in practicals:
+            path = training / "TP" / f"{stem}.html"
+            outputs[path] = practical(path, practicals)
     stale = []
     for path, (title, body, script) in outputs.items():
         content = page(path, title, body, script)

@@ -1,5 +1,64 @@
 # Journal des évolutions
 
+## 2026-12-11 — Mémo d’intégration d’un cours
+
+- [docs/INTEGRER_UN_COURS.md](docs/INTEGRER_UN_COURS.md) et sa vue HTML, accessible depuis l’accueil du portail.
+
+## 2026-12-11 — Nettoyage, avec l’accord de l’apprenant
+
+- Supprimés : exercices et corrigés de L01 à L03 (Markdown et HTML), PARCOURS.html, renvois CASE-001.md à CASE-003.md, C1-M1-L01_BETTER_SOFTWARE.md/.html, create-spm-structure.ps1, MODELE_FICHE_CADRAGE.md, dossiers vides examples/ et matt-pocock-skills/. Détail et récupération : [MIGRATION.md](docs/MIGRATION.md).
+- Le générateur ne produit plus de pages d’exercices. validate.py tolère les éléments initiaux retirés et vérifie qu’ils restent intègres dans l’archive.
+
+## 2026-12-11 — Parcours exclusivement composé de TP Claude Code
+
+- Nouveau point d'entrée [TRAVAUX_PRATIQUES.md](TRAVAUX_PRATIQUES.md) et sa vue HTML : TP-PRJ-01, CASE-001 à 003, TP de L02 et L03. La navigation « Pratique » du portail, l'accueil et les cours y renvoient. Les exercices et corrigés sont conservés mais retirés du parcours.
+- TP-PRJ-01 réécrit : six étapes réalisées dans Claude Code avec setup-matt-pocock-skills, grill-me, domain-modeling, spm-product-vision, grill-with-docs et spm-learning. Corrigé adapté, avec les risques attendus de chaque skill.
+- scripts/setup_workspace.py installe une copie non modifiée des skills Matt Pocock et des prototypes SPM dans l'espace d'un projet (configuration C) ; copies ignorées par Git. CLAUDE.md propre à TaskManagerAI.
+- Générateur du portail : rendu du code en ligne, pages du parcours et de TP-PRJ-01.
+
+## 2026-12-11 — Apprentissage pratique et pilotage depuis Claude Code
+
+- Méthodologie Learning by Doing : [docs/METHODOLOGIE_APPRENTISSAGE.md](docs/METHODOLOGIE_APPRENTISSAGE.md) (cycle en six phases, modes LEARN/PRACTICE/BUILD/EVALUATE/PROJECT, décisions de benchmark, états de l’apprenant).
+- Règles communes Codex/Claude dans AGENTS.md ; CLAUDE.md l’importe et conserve toutes ses règles antérieures. CLAUDE.md racine ajouté comme pointeur.
+- Suivi structuré : learning/PROGRESS.yaml, modèle de session, scripts/learning_status.py (status, next, check).
+- Skills expérimentaux sous .claude/skills/ : spm-learning (routeur) et coursera-to-skills (pilote le processus d’intégration existant).
+- Projets fil rouge : TaskManagerAI actif, MessengerAI et SmartMaintenanceAI planifiés. TP-PRJ-01 avec client simulé et corrigé séparés.
+- Workflow cible en 22 étapes avec couverture réelle ; décisions de benchmark ajoutées à la matrice ; ROADMAP.md.
+- Aucun fichier supprimé ; skills Matt Pocock et travaux Codex en cours non modifiés, hormis des ajouts au plan, au processus et à la matrice.
+
+## 2026-12-07 — Revue de cohérence C1-M1-L01 à L03
+
+- L03 : le corrigé ne présente plus les messages au support comme une observation du travail des agents. Le besoin reformulé reprend le sens du statut « Pris en charge ». La question 4 précise que le libellé retenu vient d’essais ultérieurs, sans contredire le résultat de la question 3.
+- L02 : le corrigé situe l’essai de reprise du connecteur dans le travail d’intégration, en cohérence avec le budget de cinq jours-personnes. Unité harmonisée en jours-personnes dans les TP.
+- README racine remplacé par une présentation du dépôt.
+
+## 2026-12-07 — Travaux pratiques guidés
+
+- Les neuf TP donnent des étapes courtes, un exemple de note ou de preuve et un résultat attendu. Le prompt et la grille de CASE-001 restent identiques.
+- Les TP formatifs des leçons 2 et 3 reprennent le portail de demandes d’intervention. Leurs fiches scénario et critères ont été mis à jour.
+
+## 2026-12-07 — Simplification pédagogique des exercices
+
+- Les trois fiches commencent par un exemple résolu et progressent des notions à une décision concrète, avec un corrigé sur 20.
+
+## 2026-12-07 — Exercices pour responsable d’application et tech lead
+
+- Reprise des exercices des trois leçons intégrées autour d’un portail interne de demandes d’intervention.
+- Consignes, faits et formats de réponse explicités. Corrigés séparés avec barèmes sur 20.
+- Régénération des énoncés et corrigés HTML. Les TP comparatifs restent disponibles.
+
+## 2026-12-07 — Intégration de C1-M1-L03
+
+- Cours sur le rôle du chef de produit logiciel, visuels, exercices, corrigés et trois TP consultables en HTML hors connexion.
+- Ajout de C1-K018 et C1-K019 sur la valeur métier et l’observation. Enrichissement des entrées sur le rôle, les besoins et la collaboration.
+- Protocole formatif sur une demande de rappels quotidiens. La référence CASE-001 et le prototype existant restent applicables.
+
+## 2026-12-07 — Intégration de C1-M1-L02
+
+- Cours sur les causes d’une dérive de projet, infographie HTML, exercices, corrigés et trois TP consultables hors connexion.
+- Ajout de C1-K016 et C1-K017 et enrichissement des entrées liées à la coordination, aux besoins, aux risques et au suivi.
+- Protocole formatif distinct de CASE-001. Les skills existants sont réutilisés et les comportements restent à observer.
+
 ## 2026-12-06 — Travaux pratiques en HTML
 
 - Les trois TP de C1-M1-L01 sont consultables depuis la page des exercices, avec copie des commandes et des prompts.

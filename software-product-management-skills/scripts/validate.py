@@ -18,6 +18,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = ROOT / "archive/migration-2026-12-06"
 TP = ROOT / "training/C1-introduction/module-01/lesson-01/TP"
 FENCE = "\x60" * 3
+# Éléments initiaux retirés avec l'accord de l'apprenant (2026-12-11) ; copie intègre dans SNAPSHOT.
+RETIRED = {
+    "create-spm-structure.ps1",
+    "knowledge/C1-introduction/module-01/lesson-01/C1-M1-L01_BETTER_SOFTWARE.html",
+    "knowledge/C1-introduction/module-01/lesson-01/C1-M1-L01_BETTER_SOFTWARE.md",
+    "examples",
+}
 
 
 def digest(data):
@@ -84,6 +91,8 @@ def verify_markdown_links():
     for path in sorted(ROOT.rglob("*.md")):
         if path.is_relative_to(ROOT / "sandbox/.claude"):
             continue
+        if path.is_relative_to(ROOT / "projects") and ".claude" in path.relative_to(ROOT / "projects").parts:
+            continue  # copies installées par scripts/setup_workspace.py
         text = path.read_text(encoding="utf-8-sig")
         text = re.sub(rf"(?ms)^{FENCE}[^\n]*\n.*?^{FENCE}\s*$", "", text)
         for href in re.findall(r"\[[^\]\n]+\]\(([^)\n]+)\)", text):
@@ -109,11 +118,14 @@ def verify_snapshot():
         assert archive.testzip() is None
         assert set(archive.namelist()) == {entry["path"] for entry in manifest["files"]} | {folder + "/" for folder in manifest["directories"]}
         for directory in manifest["directories"]:
-            assert (ROOT / directory).is_dir(), directory
+            assert directory in RETIRED or (ROOT / directory).is_dir(), directory
         for entry in manifest["files"]:
             name = entry["path"]
             assert digest(archive.read(name)) == entry["sha256"], name
             current = ROOT / name
+            if name in RETIRED:
+                assert not current.exists(), name
+                continue
             assert current.is_file(), name
             if digest(current.read_bytes()) != entry["sha256"]:
                 changed.append(name)
@@ -127,7 +139,7 @@ def verify_snapshot():
     assert set(changed) <= allowed, changed
     for name in sorted(changed):
         print(f"Modifié : {name}")
-    print(f"{len(manifest['files'])} fichiers initiaux présents. Skills tiers et configuration du sandbox identiques à la sauvegarde.")
+    print(f"{len(manifest['files']) - len(RETIRED & {e['path'] for e in manifest['files']})} fichiers initiaux présents, {len(RETIRED)} retirés et conservés dans l'archive. Skills tiers et configuration du sandbox identiques à la sauvegarde.")
 
 
 def verify_data():
@@ -156,16 +168,16 @@ def verify_data():
     assert set(re.findall(r"PV-\d{3}", assertions)) == set(re.findall(r"PV-\d{3}", spec)) == set(re.findall(r"PV-\d{3}", trace))
     registry = (ROOT / "knowledge/KNOWLEDGE_REGISTRY.md").read_text(encoding="utf-8")
     ids = re.findall(r"(?m)^\| (C1-K\d{3}) \|", registry)
-    assert ids == [f"C1-K{i:03}" for i in range(1, 16)]
-    assert set(re.findall(r"C1-K\d{3}", trace)) <= set(ids)
+    assert len(ids) >= 17 and ids == [f"C1-K{i:03}" for i in range(1, len(ids) + 1)]
+    for path in (ROOT / "knowledge/C1-introduction").rglob("TRACEABILITY.md"):
+        assert set(re.findall(r"C1-K\d{3}", path.read_text(encoding="utf-8"))) <= set(ids), path
     historic = (ROOT / "sandbox/PLAN_DE_TRAVAIL_SPM.md").read_text(encoding="utf-8")
     canonical = historic.split(FENCE + "text\n", 1)[1].split("\n" + FENCE, 1)[0]
     assert canonical in (TP / "TP-01-MATT-POCOCK.md").read_text(encoding="utf-8")
-    assert html.escape(canonical) in (TP.parent / "EXERCICES.html").read_text(encoding="utf-8")
     assert f"<code>{html.escape(canonical)}</code>" in (TP / "TP-01-MATT-POCOCK.html").read_text(encoding="utf-8")
     proof_ids = set(re.findall(r"EV-\d{3}", (ROOT / "evaluations/MODELE_PREUVES.md").read_text(encoding="utf-8")))
     assert proof_ids == set(re.findall(r"EV-\d{3}", historic)) == {f"EV-{i:03}" for i in range(1, 13)}
-    print(f"{len(json_files)} JSON, {len(yaml_files)} YAML, 13 front matters, 15 identifiants C1, exigences PV et 12 critères CASE-001 vérifiés.")
+    print(f"{len(json_files)} JSON, {len(yaml_files)} YAML, 13 front matters, {len(ids)} identifiants C1, exigences PV et 12 critères CASE-001 vérifiés.")
 
 
 def unique_keys(path, pairs):

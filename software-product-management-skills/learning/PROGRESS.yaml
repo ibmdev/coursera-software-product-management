@@ -1,0 +1,273 @@
+# État de l'apprentissage — source de vérité pour la reprise entre sessions.
+# Lu par scripts/learning_status.py et par le skill spm-learning.
+# Règle : un état « applique_tp » ou « valide » exige une preuve (chemin d'un fichier conservé).
+# Une synthèse ou un skill généré ne fait jamais passer une compétence à « valide ».
+
+schema_version: 1
+mis_a_jour: 2026-12-11
+parcours: TRAVAUX_PRATIQUES.md  # uniquement des TP Claude Code ; aucun exercice
+
+etats:
+  apprenant: [non_etudie, etudie, applique_tp, valide, a_approfondir]
+  integration: [non_fournie, carte_seulement, source_disponible, integree]
+  tp: [disponible, en_cours, termine, valide, abandonne]
+  skill: [candidat, placeholder, prototype, experimental, valide, defer]
+
+formations:
+  - id: C1
+    titre: Introduction to Software Product Management (University of Alberta)
+    statut: en_cours
+    lecons:
+      - id: C1-M1-L01
+        titre: Un meilleur logiciel — Better Software
+        integration: integree
+        apprenant: etudie
+        support: knowledge/C1-introduction/module-01/lesson-01/COURS.md
+        note: État « etudie » déduit des transcriptions fournies. À confirmer par l'apprenant.
+      - id: C1-M1-L02
+        titre: Pourquoi la gestion de produits logiciels ?
+        integration: integree
+        apprenant: etudie
+        support: knowledge/C1-introduction/module-01/lesson-02/COURS.md
+        note: À confirmer par l'apprenant.
+      - id: C1-M1-L03
+        titre: Le rôle du chef de produit logiciel
+        integration: integree
+        apprenant: etudie
+        support: knowledge/C1-introduction/module-01/lesson-03/COURS.md
+        note: À confirmer par l'apprenant.
+      - id: C1-M1-L04
+        titre: Vidéos 1.1.4 à 1.1.6 — conseils d'étude, plagiat, structure de la spécialisation
+        integration: source_disponible
+        apprenant: non_etudie
+        source: ../Ressources/C1/module-01/lesson-04/
+        note: Contenu organisationnel. Décision proposée KNOWLEDGE_ONLY, sans TP ni skill.
+  - id: C2
+    titre: Software Processes and Agile Practices
+    statut: non_commence
+    integration: carte_seulement
+  - id: C3
+    titre: Client Needs and Software Requirements
+    statut: en_cours_cote_apprenant
+    integration: carte_seulement
+    note: Formation suivie sur Coursera. Aucune transcription fournie au dépôt. Ne rien intégrer sans source.
+  - id: C4
+    titre: Agile Planning for Software Products
+    statut: non_commence
+    integration: carte_seulement
+  - id: C5
+    titre: Reviews and Metrics for Software Improvements
+    statut: non_commence
+    integration: carte_seulement
+  - id: C6
+    titre: Software Product Management Capstone
+    statut: non_commence
+    integration: carte_seulement
+
+# Compétences opérationnelles visées. Elles s'appuient sur les identifiants du registre
+# knowledge/KNOWLEDGE_REGISTRY.md. « etudie » = connaissance vue, pas encore pratiquée.
+competences:
+  - id: CMP-001
+    libelle: Distinguer fait observé, besoin, idée de solution, hypothèse et inconnue dans une demande client
+    connaissances: [C1-K009, C1-K019]
+    etat: etudie
+    preuves: []
+  - id: CMP-002
+    libelle: Conduire un entretien de clarification avec un client (questions ouvertes, reformulation)
+    connaissances: [C1-K004, C1-K009, C1-K014]
+    etat: etudie
+    preuves: []
+  - id: CMP-003
+    libelle: Identifier les parties prenantes et utilisateurs, directs et indirects
+    connaissances: [C1-K004, C1-K013, C1-K017]
+    etat: etudie
+    preuves: []
+  - id: CMP-004
+    libelle: Relier une demande à sa valeur métier vérifiable
+    connaissances: [C1-K017, C1-K018]
+    etat: etudie
+    preuves: []
+  - id: CMP-005
+    libelle: Définir un signal de réussite observable et distinguer validation et vérification
+    connaissances: [C1-K001, C1-K002, C1-K005]
+    etat: etudie
+    preuves: []
+  - id: CMP-006
+    libelle: Délimiter un périmètre de première version et expliciter les arbitrages sous contrainte
+    connaissances: [C1-K010, C1-K015]
+    etat: etudie
+    preuves: []
+  - id: CMP-007
+    libelle: Piloter des skills (grilling, domain-modeling, spm-product-vision) et juger leurs sorties de façon critique
+    connaissances: [C1-K009]
+    etat: non_etudie
+    preuves: []
+
+# TP disponibles. « priorite » ordonne la proposition de /spm-learning next (1 = d'abord).
+tp:
+  - id: TP-PRJ-01
+    titre: TaskManagerAI — Cadrer le besoin avec Claude Code et les skills
+    projet: taskmanagerai
+    types: [pedagogique, experimental]
+    skills: [setup-matt-pocock-skills, grill-me, domain-modeling, spm-product-vision, grill-with-docs, spm-learning]
+    mode: PRACTICE
+    priorite: 1
+    statut: disponible
+    etape_courante: null
+    enonce: projects/taskmanagerai/tp/TP-PRJ-01/ENONCE.md
+    session: learning/sessions/TP-PRJ-01.md
+    competences: [CMP-001, CMP-002, CMP-003, CMP-004, CMP-005, CMP-006, CMP-007]
+  - id: CASE-001
+    titre: Student Task Manager — entretien de référence avec grill-with-docs (configuration B)
+    projet: null
+    types: [experimental]
+    mode: EVALUATE
+    priorite: 2
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-01/TP/TP-01-MATT-POCOCK.md
+    competences: [CMP-007]
+  - id: CASE-002
+    titre: Éprouver spm-product-vision
+    types: [experimental]
+    mode: EVALUATE
+    priorite: 5
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-01/TP/TP-02-SPM.md
+    competences: [CMP-005]
+  - id: CASE-003
+    titre: Combiner entretien et vision produit (configurations B et C)
+    types: [experimental]
+    mode: EVALUATE
+    priorite: 6
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-01/TP/TP-03-INTEGRATION.md
+    competences: [CMP-005, CMP-007]
+  - id: L02-TP01
+    titre: Préparer une démonstration avec Matt Pocock
+    types: [pedagogique]
+    mode: PRACTICE
+    priorite: 7
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-02/TP/TP-01-MATT-POCOCK.md
+    competences: [CMP-005, CMP-006]
+  - id: L03-TP01
+    titre: Clarifier une demande de rappels avec Matt Pocock
+    types: [pedagogique]
+    mode: PRACTICE
+    priorite: 3
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-03/TP/TP-01-MATT-POCOCK.md
+    competences: [CMP-001, CMP-002]
+  - id: L03-TP02
+    titre: Proposer un essai avant de promettre une fonctionnalité
+    types: [pedagogique]
+    mode: PRACTICE
+    priorite: 8
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-03/TP/TP-02-SPM.md
+    competences: [CMP-004, CMP-005]
+  - id: L03-TP03
+    titre: Comparer deux propositions avant de rédiger une exigence
+    types: [experimental]
+    mode: EVALUATE
+    priorite: 9
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-03/TP/TP-03-INTEGRATION.md
+    competences: [CMP-007]
+  - id: L02-TP02
+    titre: Décrire ce que la démonstration doit prouver
+    types: [pedagogique]
+    mode: PRACTICE
+    priorite: 10
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-02/TP/TP-02-SPM.md
+    competences: [CMP-005]
+  - id: L02-TP03
+    titre: Comparer deux comptes rendus avant une démonstration
+    types: [experimental]
+    mode: EVALUATE
+    priorite: 11
+    statut: disponible
+    etape_courante: null
+    enonce: training/C1-introduction/module-01/lesson-02/TP/TP-03-INTEGRATION.md
+    competences: [CMP-007]
+
+# Composants du framework. Emplacement relatif à la racine du laboratoire.
+skills:
+  - id: spm-learning
+    emplacement: .claude/skills/spm-learning/SKILL.md
+    statut: experimental
+    decision: CREATE
+    note: Routeur pédagogique (status, next, learn, practice, resume, build, evaluate, project, review).
+  - id: coursera-to-skills
+    emplacement: .claude/skills/coursera-to-skills/SKILL.md
+    statut: experimental
+    decision: CREATE
+    note: Méta-skill. Enveloppe docs/PROCESS_INTEGRATION_CONNAISSANCES.md avec reprise et points de validation.
+  - id: spm-product-vision
+    emplacement: skills/spm-product-vision/SKILL.md
+    statut: prototype
+    decision: DEFER
+    note: Comportement non testé. CASE-002 et CASE-003 doivent produire les preuves.
+  - id: spm-success-criteria
+    emplacement: skills/spm-success-criteria/SKILL.md
+    statut: placeholder
+    decision: DEFER
+  - id: spm-validation
+    emplacement: skills/spm-validation/SKILL.md
+    statut: placeholder
+    decision: DEFER
+  - id: spm-verification
+    emplacement: skills/spm-verification/SKILL.md
+    statut: placeholder
+    decision: DEFER
+  - id: spm-process-definition
+    emplacement: skills/spm-process-definition/SKILL.md
+    statut: placeholder
+    decision: DEFER
+  - id: spm-requirements-review
+    emplacement: skills/spm-requirements-review/SKILL.md
+    statut: placeholder
+    decision: DEFER
+    note: Candidat naturel après intégration de C3 (Client Needs and Software Requirements).
+  - id: spm-risk-management
+    emplacement: skills/spm-risk-management/SKILL.md
+    statut: placeholder
+    decision: DEFER
+  - id: spm-monitoring
+    emplacement: skills/spm-monitoring/SKILL.md
+    statut: placeholder
+    decision: DEFER
+
+projets:
+  - id: taskmanagerai
+    niveau: debutant
+    statut: actif
+    dossier: projects/taskmanagerai/README.md
+  - id: messengerai
+    niveau: intermediaire
+    statut: planifie
+    note: Démarrer après l'intégration de C3. Vérifier les contraintes Android SMS avant toute exigence.
+  - id: smartmaintenanceai
+    niveau: avance
+    statut: planifie
+    note: Démarrer après C3 et C4. Fonctionnalités candidates non validées.
+
+experimentations:
+  - id: CASE-001
+    statut: prepare
+    preuves: []
+  - id: CASE-002
+    statut: prepare
+    preuves: []
+  - id: CASE-003
+    statut: prepare
+    preuves: []

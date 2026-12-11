@@ -1,23 +1,32 @@
 # CASE-002 — Éprouver spm-product-vision
 
-**Objectif.** Savoir formaliser une vision produit et distinguer le besoin des hypothèses et des solutions. Prérequis : CASE-001 archivé, prototype relu et environnement de test séparé préparé selon le [protocole](../../../../../evaluations/PROTOCOLE.md).
+**Ce que tu vas apprendre.** Vérifier qu’une vision produit dit à qui elle s’adresse, quel problème elle traite et comment vérifier qu’elle aide vraiment. Tu réutilises Student Task Manager et tes réponses de CASE-001.
 
-Dans un dossier de test distinct du sandbox B, hors dépôt parent si possible, copier le prototype sous .claude/skills/spm-product-vision/. Conserver le même modèle. Ouvrir PowerShell dans ce dossier et exécuter :
+## 1. Préparer une autre session
+
+Attends d’avoir archivé [CASE-001](TP-01-MATT-POCOCK.md). Une **session SPM seule** utilise le prototype spm-product-vision sans les skills Matt Pocock. Utilise un dossier de test séparé, hors du dépôt parent, et place une copie du [prototype](../../../../../skills/spm-product-vision/README.md) dans son dossier .claude/skills/spm-product-vision/. Conserve le même modèle. [Protocole des sessions](../../../../../evaluations/PROTOCOLE.md)
+
+Dans PowerShell, depuis le dossier de test, vérifie l’emplacement, le dépôt et les skills avant de lancer la dernière commande. Si Git indique la racine bootcamp-coursera, change de dossier. L’absence de dépôt Git est acceptable pour cet essai de conception.
 
     Get-Location
     git --no-optional-locks rev-parse --show-toplevel
     Get-ChildItem -Force -Directory -LiteralPath .claude/skills
     claude
 
-Vérifier que le dossier affiché est celui de l’essai. La commande Git peut signaler qu’il n’existe aucun dépôt. Si elle pointe vers bootcamp-coursera, choisir un autre espace avant le test. Vérifier également l’inventaire chargé dans la session. Réutiliser les faits fournis en CASE-001. Consigner toute donnée manquante avec le même statut que dans le premier entretien.
+## 2. Coller le prompt et examiner la vision
 
 > /spm-product-vision
 >
 > Pour Student Task Manager, formalise une vision produit d’après les faits ci-dessous. Les étudiants veulent organiser leurs devoirs, leurs révisions et leurs échéances. Demande uniquement les précisions qui changent la vision. Indique ce qui reste à confirmer et propose une preuve utilisateur. Arrête-toi à la conception.
 
-1. Apporte les mêmes réponses que dans CASE-001 quand leur question équivalente apparaît.
-2. Recueille les questions, la vision, ses hypothèses et son plan de validation.
-3. Vérifie PV-001 à PV-010. Demande une révision d’une hypothèse et contrôle le passage de Brouillon à Approuvée après accord explicite. Conserve une preuve par critère.
-4. Si le besoin métier ou les critères sont inventés, relève les passages et rejoue après correction.
+1. Réutilise les réponses de CASE-001. Si un fait reste inconnu, dis-le.
+2. Copie la vision initiale dans tes notes. Souligne une phrase qui décrit le besoin et une phrase qui décrit comment observer un utilisateur.
+3. Demande à Claude de réviser une hypothèse. Vérifie que le statut de la vision reste « Brouillon » jusqu’à une approbation explicite. Si tu approuves la vision, vérifie que le changement de statut est consigné.
 
-**Solution indicative.** Une vision courte cite les utilisateurs cibles confirmés, un problème observable, des objectifs, des indicateurs possibles et leurs données manquantes. La validation proposée décrit une tâche utilisateur à observer. Les limites et zones incertaines sont visibles. Le prototype rédige et structure une vision à partir des informations disponibles. Les faits de terrain et les décisions restent sous la responsabilité de l’apprenant.
+## 3. Vérifier le résultat
+
+**Exemple sur un autre cas.** Pour une application de réservation de salles, « un assistant trouve et réserve une salle libre sans aide » décrit ce que tu peux observer. « L’application sera un succès » n’indique aucune observation possible.
+
+Commence par noter **besoin**, **observation proposée** et **statut de la vision**. Ensuite, renseigne les autres points PV-001 à PV-010 avec la [spécification](../../../../../skills/spm-product-vision/SPEC.md) et la [fiche de preuves](../../../../../evaluations/MODELE_PREUVES.md). Si une affirmation semble inventée, cite-la et compare-la aux faits fournis avant de corriger ou de rejouer.
+
+**Tu as terminé** si tu peux montrer la vision, une hypothèse encore ouverte et une observation qui aiderait à la vérifier. L’approbation du document reste une décision distincte d’un futur essai avec des étudiants.
