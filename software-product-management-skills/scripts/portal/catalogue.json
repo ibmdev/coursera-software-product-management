@@ -4,7 +4,7 @@
       "C1",
       "Introduction to Software Product Management",
       "M1 · La discipline",
-      "Trois leçons intégrées"
+      "Quatre leçons intégrées"
     ],
     [
       "C2",
@@ -59,6 +59,11 @@
         ["TP-02-SPM", "L03-TP02 · SPM", "Relier vision, valeur métier et observation."],
         ["TP-03-INTEGRATION", "L03-TP03 · Intégration", "Comparer les synthèses et préparer une exigence."]
       ]
+    },
+    "lesson-04": {
+      "title": "Apprendre, citer ses sources, se repérer dans la spécialisation",
+      "practical_title": "Leçon sans TP",
+      "practicals": []
     }
   }
 }

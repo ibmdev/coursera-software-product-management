@@ -4,7 +4,7 @@ Ouvre [le portail local](INDEX.html) pour accéder au cours, aux exercices, aux 
 
 ## Prise en main
 
-1. Relire les cours [L01](knowledge/C1-introduction/module-01/lesson-01/COURS.html), [L02](knowledge/C1-introduction/module-01/lesson-02/COURS.html)  et [L03](knowledge/C1-introduction/module-01/lesson-03/COURS.html).
+1. Relire les cours [L01](knowledge/C1-introduction/module-01/lesson-01/COURS.html), [L02](knowledge/C1-introduction/module-01/lesson-02/COURS.html) , [L03](knowledge/C1-introduction/module-01/lesson-03/COURS.html) et [L04](knowledge/C1-introduction/module-01/lesson-04/COURS.html).
 2. Ouvrir [le parcours de travaux pratiques](TRAVAUX_PRATIQUES.html) : tous les TP se font dans Claude Code avec les skills Matt Pocock et SPM.
 3. Commencer par [TP-PRJ-01 — TaskManagerAI](projects/taskmanagerai/tp/TP-PRJ-01/ENONCE.html), après `python scripts/setup_workspace.py projects/taskmanagerai`.
 

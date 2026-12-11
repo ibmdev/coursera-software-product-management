@@ -10,7 +10,7 @@ Tous les TP se réalisent **dans Claude Code**, avec les skills Matt Pocock et l
 | sandbox | Matt Pocock uniquement | B, référence | Aucune, déjà installé |
 | Racine du laboratoire | spm-learning, coursera-to-skills | Pilotage | Aucune |
 
-Relis le cours correspondant avant chaque TP : [L01](knowledge/C1-introduction/module-01/lesson-01/COURS.html), [L02](knowledge/C1-introduction/module-01/lesson-02/COURS.html), [L03](knowledge/C1-introduction/module-01/lesson-03/COURS.html).
+Relis le cours correspondant avant chaque TP : [L01](knowledge/C1-introduction/module-01/lesson-01/COURS.html), [L02](knowledge/C1-introduction/module-01/lesson-02/COURS.html), [L03](knowledge/C1-introduction/module-01/lesson-03/COURS.html). La leçon [L04](knowledge/C1-introduction/module-01/lesson-04/COURS.html) n'a pas de TP.
 
 ## Parcours recommandé — C1, module 1
 

@@ -23,6 +23,8 @@ La [leçon C1-M1-L02](../knowledge/C1-introduction/module-01/lesson-02/KNOWLEDGE
 
 La [leçon C1-M1-L03](../knowledge/C1-introduction/module-01/lesson-03/KNOWLEDGE.md) prépare la comparaison entre clarification, vision et spécification. Les TP examinent l’effet de la reformulation par public et de l’observation du besoin sur la qualité des exigences candidates.
 
+La [leçon C1-M1-L04](../knowledge/C1-introduction/module-01/lesson-04/KNOWLEDGE.md) est organisationnelle (conseils d’étude, plagiat, structure de la spécialisation). Ses besoins sont déjà couverts par spm-product-vision (provenance des faits), domain-modeling (ADR) et spm-learning (journal de session, protocole PRACTICE). Décision KNOWLEDGE_ONLY, sans TP.
+
 ## Décisions de benchmark (2026-12-11)
 
 Vocabulaire défini dans [la méthodologie](../docs/METHODOLOGIE_APPRENTISSAGE.md). Couverture établie **à la lecture** des SKILL.md de f72828b ; aucune n'est encore confirmée par une exécution.
@@ -36,4 +38,5 @@ Vocabulaire défini dans [la méthodologie](../docs/METHODOLOGIE_APPRENTISSAGE.m
 | Disposer de B + SPM dans un projet | Copie manuelle décrite dans CASE-002/003 | SCRIPT | `setup_workspace.py` copie à l'identique les skills Matt Pocock du sandbox et les prototypes SPM non vides ; vérification par `--check`. |
 | Intégration d'une leçon | docs/PROCESS_INTEGRATION_CONNAISSANCES.md (Codex) | CREATE (enveloppe) | `coursera-to-skills` pilote le processus existant sans le dupliquer ; ajoute reprise et points d'arrêt. |
 | Rédaction de skills | writing-for-agents | REUSE | Règles de rédaction et d'invocation appliquées aux deux nouveaux skills. |
+| Citer ses sources, dater ses décisions, soumettre son propre travail (C1-M1-L04) | spm-product-vision, domain-modeling (ADR-FORMAT), spm-learning (practice.md) | KNOWLEDGE_ONLY | Couverture constatée à la lecture, aucun écart ; leçon sans méthode produit nouvelle. |
 | Validation, vérification, critères de réussite, risques, suivi, processus, revue des exigences | Placeholders SPM vides | DEFER | Aucun écart observé ; attendre les preuves des CASE et l'intégration de C3. |

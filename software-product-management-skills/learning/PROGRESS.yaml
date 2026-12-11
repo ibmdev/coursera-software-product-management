@@ -38,10 +38,11 @@ formations:
         note: À confirmer par l'apprenant.
       - id: C1-M1-L04
         titre: Vidéos 1.1.4 à 1.1.6 — conseils d'étude, plagiat, structure de la spécialisation
-        integration: source_disponible
+        integration: integree
         apprenant: non_etudie
+        support: knowledge/C1-introduction/module-01/lesson-04/COURS.md
         source: ../Ressources/C1/module-01/lesson-04/
-        note: Contenu organisationnel. Décision proposée KNOWLEDGE_ONLY, sans TP ni skill.
+        note: Intégrée le 2026-12-11. Décision KNOWLEDGE_ONLY approuvée, sans TP ni skill.
   - id: C2
     titre: Software Processes and Agile Practices
     statut: non_commence

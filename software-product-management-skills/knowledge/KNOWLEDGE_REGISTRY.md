@@ -9,8 +9,8 @@ Les fiches de [L01](C1-introduction/module-01/lesson-01/SOURCES.md), [L02](C1-in
 | C1-K003 | Projet bien géré et processus proportionné | L01. L02 illustre une coordination insuffisante avant la démonstration. |
 | C1-K004 | Rôle du Product Manager | L01 et L03. Responsabilité du succès du produit, motivation de l’équipe, communication adaptée à chaque public. |
 | C1-K005 | Critères de réussite, notion évoquée par la matrice locale | C1 V2.2 p. 6, dimensions et métriques de réussite projet et produit. |
-| C1-K006 | Quatre valeurs Agile | C1 V2.2 p. 6, repère de cours hors L01. |
-| C1-K007 | Douze principes Agile | C1 V2.2 p. 7–8, sujet repéré et à approfondir dans la leçon 1.2.2 |
+| C1-K006 | Quatre valeurs Agile | C1 V2.2 p. 6, repère de cours hors L01. L04 rappelle que l’Agile est un ensemble de pratiques disciplinées, avec planification et règles. |
+| C1-K007 | Douze principes Agile | C1 V2.2 p. 7–8, sujet repéré et à approfondir dans la leçon 1.2.2. Repère L04, sans enrichissement. |
 | C1-K008 | Processus logiciel et coordination | L01, intégré après contrôle de la transcription |
 | C1-K009 | Besoins et exigences évolutives | L01 et L02. L03 approfondit la traduction du besoin ambigu en exigence clarifiée, puis en spécification. |
 | C1-K010 | Planification sous contraintes | L01, intégré après contrôle de la transcription |

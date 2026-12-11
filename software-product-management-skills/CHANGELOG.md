@@ -1,5 +1,11 @@
 # Journal des évolutions
 
+## 2026-12-11 — Intégration de C1-M1-L04 (vidéos 1.1.4 à 1.1.6)
+
+- Leçon intégrée avec /coursera-to-skills : COURS.md, SOURCES.md, KNOWLEDGE.md et INTEGRATION.md sous knowledge/C1-introduction/module-01/lesson-04/, vue HTML générée à partir du gabarit scripts/portal/lesson-04.html.
+- Décisions de l'apprenant : métaphore de l'inukshuk en note de cours (pas d'entrée C1-K020), aucun TP, décision KNOWLEDGE_ONLY. Phase 5 sans objet.
+- Registre : repère L04 sur C1-K006 et C1-K007. Traçabilité, matrice Matt Pocock, PROGRESS.yaml (leçon integree, apprenant non_etudie), plan de travail et feuille de route mis à jour.
+
 ## 2026-12-11 — Mémo d’intégration d’un cours
 
 - [docs/INTEGRER_UN_COURS.md](docs/INTEGRER_UN_COURS.md) et sa vue HTML, accessible depuis l’accueil du portail.

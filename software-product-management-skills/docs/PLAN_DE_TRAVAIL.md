@@ -7,6 +7,7 @@ Ce document est le référentiel d’avancement. Le [portail](../INDEX.html) en 
 | C1-M1-L01 | Transcription, notes C1 V2.2, glossaire et carte consultés. Livraison V0.2 examinée. | Transcription analysée et rapprochée des notes C1 | Markdown et HTML produits | 15 entrées rapprochées. Principes Agile à approfondir. | Préparés. Réalisation non attestée. |
 | C1-M1-L02 | Transcription classée et référencée | Chronologie et causes de dérive analysées | Markdown et HTML produits | Quatre entrées enrichies et deux ajoutées | Préparés. Réalisation non attestée. |
 | C1-M1-L03 | Transcription classée et référencée | Rôle, valeur métier et recherche utilisateur analysés | Markdown et HTML produits | Trois entrées enrichies et deux ajoutées | Préparés. Réalisation non attestée. |
+| C1-M1-L04 | Trois transcriptions (1.1.4 à 1.1.6) classées et référencées, carte du cours consultée | Conseils d’étude, plagiat et structure de la spécialisation analysés | Markdown et HTML produits | Aucune entrée nouvelle ; repère sur C1-K006 et C1-K007. Décision KNOWLEDGE_ONLY. | Sans TP, décision de l’apprenant. |
 | Reste de C1 et C2 à C6 | À fournir au fil de la formation | À venir | À venir | À venir | À venir |
 
 | Cas | TP préparé | TP exécuté | Preuves |
