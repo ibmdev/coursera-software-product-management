@@ -12,3 +12,13 @@ Projet fil rouge du laboratoire SPM. Communiquer en français ; garder les ident
 - Preuves de l'apprenant : livrables/<TP-ID>/ (transcripts, notes, bilans).
 
 Les skills de cet espace sont installés par `python scripts/setup_workspace.py projects/taskmanagerai` depuis la racine du laboratoire : Matt Pocock (f72828b, non modifiés) et prototypes SPM. Règles générales : [AGENTS.md](../../AGENTS.md).
+
+## Agent skills
+
+### Issue tracker
+
+Fichiers Markdown locaux sous `.scratch/` à la racine de cet espace (`projects/taskmanagerai/`), créés seulement quand les specs et tickets sont autorisés. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Single-context : `GLOSSARY.md` et `docs/adr/` à la racine de cet espace. See `docs/agents/domain.md`.

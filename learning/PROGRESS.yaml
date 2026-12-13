@@ -4,7 +4,7 @@
 # Une synthèse ou un skill généré ne fait jamais passer une compétence à « valide ».
 
 schema_version: 1
-mis_a_jour: 2026-12-11
+mis_a_jour: 2026-12-12
 parcours: TRAVAUX_PRATIQUES.md  # uniquement des TP Claude Code ; aucun exercice
 
 etats:
@@ -41,7 +41,7 @@ formations:
         integration: integree
         apprenant: non_etudie
         support: knowledge/C1-introduction/module-01/lesson-04/COURS.md
-        source: ../Ressources/C1/module-01/lesson-04/
+        source: Ressources/C1/module-01/lesson-04/
         note: Intégrée le 2026-12-11. Décision KNOWLEDGE_ONLY approuvée, sans TP ni skill.
   - id: C2
     titre: Software Processes and Agile Practices
@@ -113,8 +113,8 @@ tp:
     skills: [setup-matt-pocock-skills, grill-me, domain-modeling, spm-product-vision, grill-with-docs, spm-learning]
     mode: PRACTICE
     priorite: 1
-    statut: disponible
-    etape_courante: null
+    statut: en_cours
+    etape_courante: 2
     enonce: projects/taskmanagerai/tp/TP-PRJ-01/ENONCE.md
     session: learning/sessions/TP-PRJ-01.md
     competences: [CMP-001, CMP-002, CMP-003, CMP-004, CMP-005, CMP-006, CMP-007]
