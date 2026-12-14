@@ -42,6 +42,8 @@ Laboratoire d'apprentissage du Software Product Management (spécialisation Univ
 
 **Dépôt.** Préserver les fichiers locaux et les modifications en cours de l'autre agent. Modifications incrémentales, pas de refonte destructive. Demander l'accord avant une suppression, un commit, un push ou un accès à des sources hors périmètre. Le sandbox appartient au dépôt Git. Le dépôt GitHub est privé : ne jamais le rendre public tant que `Ressources/` est dans l'historique.
 
+**Branches de TP.** Chaque TP se déroule sur sa propre branche `tp/<tp-id>` (en minuscules, par exemple `tp/tp-prj-01`), créée depuis `main` au démarrage du TP. Toutes les sessions du TP, sur PC ou sur smartphone, commencent par `git fetch origin` puis se placent sur cette branche ; elles y commitent et poussent leurs livrables et leur suivi. La branche est fusionnée dans `main` quand le TP est terminé (étape de bilan faite), après accord de l'apprenant.
+
 ## Validation
 
 Depuis la racine du laboratoire : `python scripts/build_portal.py --check`, `python scripts/validate.py`, `python scripts/learning_status.py check`, `python scripts/setup_workspace.py projects/<projet> --check`.

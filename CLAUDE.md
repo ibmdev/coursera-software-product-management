@@ -17,4 +17,6 @@ Claude Code est l'environnement opérationnel : usage des skills, TP, conception
 
 **TP uniquement.** Ne jamais proposer d'exercice, de QCM ou de questionnaire. Chaque activité pratique est un TP réalisé dans Claude Code avec des skills ; voir [TRAVAUX_PRATIQUES.md](TRAVAUX_PRATIQUES.md).
 
+**Prompt de l'étape suivante.** À la fin de chaque étape de TP (et quand l'apprenant demande la suite), fournir le prompt complet, prêt à copier, de l'étape suivante. Il doit être utilisable dans une nouvelle session ouverte à la racine du dépôt, y compris depuis un smartphone : chemins complets depuis la racine, passage sur la branche `tp/<tp-id>`, actions de l'étape, écriture des livrables, mise à jour du suivi après accord, puis commit et push sur la branche du TP.
+
 **Décisions.** Les décisions produit et les validations reviennent à l'apprenant : proposer et recommander, puis attendre sa décision.

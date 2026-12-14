@@ -1,5 +1,10 @@
 # Journal des évolutions
 
+## 2026-12-14 — Une branche par TP et prompt de l'étape suivante
+
+- AGENTS.md : chaque TP se déroule sur une branche `tp/<tp-id>` créée depuis `main`, fusionnée dans `main` à la fin du TP après accord de l'apprenant. Branche `tp/tp-prj-01` créée pour le TP en cours.
+- CLAUDE.md : à chaque étape de TP, Claude fournit le prompt complet, prêt à copier, de l'étape suivante, utilisable depuis une session web ou mobile ouverte à la racine du dépôt.
+
 ## 2026-12-14 — Migration vers GitHub et laboratoire à la racine du dépôt
 
 - Dépôt migré de GitLab vers GitHub (privé), branches `main` et `introduction-to-software-product-management`. L'ancien remote reste disponible sous le nom `gitlab`.
